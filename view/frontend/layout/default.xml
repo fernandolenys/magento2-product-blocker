@@ -8,7 +8,8 @@
         <referenceContainer name="before.body.end">
             <block class="Lenys\ProductBlocker\Block\CountryPopup"
                    name="lenys.country.popup"
-                   template="Lenys_ProductBlocker::country_popup.phtml"/>
+                   template="Lenys_ProductBlocker::country_popup.phtml"
+                   ifconfig="lenys_product_blocker/general/enabled"/>
         </referenceContainer>
     </body>
 </page>
