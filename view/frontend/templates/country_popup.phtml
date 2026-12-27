@@ -1,0 +1,36 @@
+<?php
+/** @var \Lenys\ProductBlocker\Block\CountryPopup $block */
+?>
+<div id="country-popup-overlay" class="country-popup-overlay">
+    <div class="country-popup-modal">
+        <div class="country-popup-header">
+            <h2><?= $block->escapeHtml(__('Where are you shopping from?')) ?></h2>
+            <p><?= $block->escapeHtml(__('Select your country to continue.')) ?></p>
+        </div>
+        <div class="country-popup-body">
+            <select id="country-popup-select" class="country-popup-select">
+                <option value=""><?= $block->escapeHtml(__('Select a country...')) ?></option>
+                <?php foreach ($block->getCountries() as $country): ?>
+                    <option value="<?= $block->escapeHtmlAttr($country['value']) ?>">
+                        <?= $block->escapeHtml($country['label']) ?>
+                    </option>
+                <?php endforeach; ?>
+            </select>
+        </div>
+        <div class="country-popup-footer">
+            <button id="country-popup-submit" class="country-popup-btn" disabled>
+                <?= $block->escapeHtml(__('Continue')) ?>
+            </button>
+        </div>
+    </div>
+</div>
+
+<script type="text/x-magento-init">
+{
+    "*": {
+        "Lenys_ProductBlocker/js/country-popup": {
+            "saveUrl": "<?= $block->escapeUrl($block->getSaveUrl()) ?>"
+        }
+    }
+}
+</script>
