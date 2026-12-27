@@ -1,0 +1,22 @@
+{
+    "name": "lenys/module-product-blocker",
+    "description": "Product Blocker",
+    "type": "magento2-module",
+    "license": "GPL-3.0",
+    "authors": [
+        {
+            "name": "OneCommerce",
+            "email": "fernandolenys@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Lenys\\ProductBlocker\\": ""
+        }
+    }
+}
